@@ -2,3 +2,9 @@
 - Portar textos da pokédex do Silver direto da rom traduzida da Tradu-Roms
 - Traduzir textos da pokédex do Gold (aparentemente não tem na versão da Tradu-Roms)
 - Ver questão dos itens de decoração do quarto, para desinverter "Doll", "Bed", etc.
+- Editar gráficos pendentes da pasta "overrides":
+  - mobile
+    - mystery_gift/mystery_gift.png
+    - outros png da pasta (talvez não seja usado, por ser do "Mobile System GB", aparentemente exclusivo do japão)
+  - tilesets
+    - ver forma de expandir "GYM" para "Ginásio", editando os tilesets
