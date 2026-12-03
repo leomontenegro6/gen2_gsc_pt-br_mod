@@ -40,15 +40,15 @@ Dito isso, estimo que cerca de metade do projeto consiste de trabalho humano, e 
 
 ## Imagens
 
-![alt text](screenshots/PNG/01.png) ![alt text](screenshots/PNG/02.png)
+![alt text](screenshots/01.png) ![alt text](screenshots/02.png)
 
-![alt text](screenshots/PNG/03.png) ![alt text](screenshots/PNG/04.png)
+![alt text](screenshots/03.png) ![alt text](screenshots/04.png)
 
-![alt text](screenshots/PNG/05.png) ![alt text](screenshots/PNG/06.png)
+![alt text](screenshots/05.png) ![alt text](screenshots/06.png)
 
-![alt text](screenshots/PNG/07.png) ![alt text](screenshots/PNG/08.png)
+![alt text](screenshots/07.png) ![alt text](screenshots/08.png)
 
-![alt text](screenshots/PNG/09.png) ![alt text](screenshots/PNG/10.png)
+![alt text](screenshots/09.png) ![alt text](screenshots/10.png)
 
 ## Instalação
 
