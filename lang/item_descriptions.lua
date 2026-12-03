@@ -6,7 +6,7 @@ return {
     ["GREAT_BALL"] = "Uma BOLA com boa\ntaxa de sucesso.",
     ["POKE_BALL"] = "Item para capturar\nos #MON.",
     ["TOWN_MAP"] = "?",
-    ["BICYCLE"] = "Uma bicleta para\nrápida deslocação.",
+    ["BICYCLE"] = "Uma bicicleta para rápida\ndeslocação.",
     ["MOON_STONE"] = "Evolui certos\ntipos de #MON.",
     ["ANTIDOTE"] = "Desenvenena o\n#MON.",
     ["BURN_HEAL"] = "Cura #MON\nqueimados.",

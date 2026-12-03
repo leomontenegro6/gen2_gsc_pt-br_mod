@@ -33,7 +33,7 @@ return {
   ["CROBAT"] = "Como resultado de<NEXT>um vôo mais<NEXT>rápido e silen-",
   ["CROCONAW"] = "As suas presas<NEXT>são posicionadas<NEXT>para trás. Quando",
   ["CUBONE"] = "Perde sua mãe<NEXT>após nascer. Veste<NEXT>a caveira de sua",
-  ["CYNDAQUIL"] = "O fogo que sai<NEXT>de suas costas<NEXT>é mais forte",
+  ["CYNDAQUIL"] = "O fogo que sai de suas<NEXT>costas é mais forte quando se<NEXT>zanga. As chamas intimidam",
   ["DELIBIRD"] = "Sempre carrega sua<NEXT>comida com ele,<NEXT>para onde for.",
   ["DEWGONG"] = "Dorme sob águas<NEXT>rasas de oceanos<NEXT>durante o dia.",
   ["DIGLETT"] = "Cava buracos e<NEXT>come raízes de<NEXT>árvores. Só sai",

@@ -33,7 +33,7 @@ return {
   ["CROBAT"] = "cioso, cresceram<NEXT>asas em suas<NEXT>pernas.",
   ["CROCONAW"] = "essas presas pren-<NEXT>dem a vítima, ela<NEXT>não pode escapar.",
   ["CUBONE"] = "mãe, nunca reve-<NEXT>lando sua verda-<NEXT>deria face.",
-  ["CYNDAQUIL"] = "quando se zanga.<NEXT>As chamas inti-<NEXT>midam os inimigos.",
+  ["CYNDAQUIL"] = "os inimigos.",
   ["DELIBIRD"] = "Se atacado, lança<NEXT>sua comida no<NEXT>oponente.",
   ["DEWGONG"] = "À noite, procura<NEXT>por comida quan-<NEXT>do está frio.",
   ["DIGLETT"] = "da terra quando<NEXT>o sol não está<NEXT>brilhando mais.",

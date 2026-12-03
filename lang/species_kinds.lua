@@ -33,7 +33,7 @@ return {
   ["CROBAT"] = "MORCEGO",
   ["CROCONAW"] = "BOCA GRANDE",
   ["CUBONE"] = "SOLITÁRIO",
-  ["CYNDAQUIL"] = "RATO FOGO",
+  ["CYNDAQUIL"] = "RATO DE FOGO",
   ["DELIBIRD"] = "ENTREGADOR",
   ["DEWGONG"] = "LEÃO DO MAR",
   ["DIGLETT"] = "TOPEIRA",
