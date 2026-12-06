@@ -1,4 +1,8 @@
-- Portar scripts a partir dos arquivos "pt-BR_msg" na raíz desse workspace.
+- Usar o "game-dialog-previewer" pra ajustar todos os diálogos do jogo, pra fazer uso da fonte VWF nova.
+  - **dialogue_crystal.lua**: parei na linha 200
+  - **rom_text.lua**: parei na linha 103
+  - **strings.lua**: parei na linha 200
+- Retraduzir textos pendentes dos scripts
 - Portar textos da pokédex do Silver direto da rom traduzida da Tradu-Roms
 - Traduzir textos da pokédex do Gold (aparentemente não tem na versão da Tradu-Roms)
 - Ver questão dos itens de decoração do quarto, para desinverter "Doll", "Bed", etc.
