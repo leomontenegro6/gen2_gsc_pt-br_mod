@@ -314,7 +314,7 @@ return {
   ["No? Come visit me\nagain."] = "Não? Venha me\nvisitar depois.",
   ["Nope! ITEMFINDER\nisn't responding."] = "Nada! O BUSCA-ITENS\nnão está respon-\011dendo.",
   ["Nope. Nothing…"] = "Não aconteceu\nnada…",
-  ["Not enough HP!"] = "Sem HP sufici-\nente!",
+  ["Not enough HP!"] = "Sem PS suficientes!",
   ["Not even a nibble!"] = "Nem uma fisgada!",
   ["Now, what did you\nsay your name was?"] = "Então, como era\nmesmo o seu nome?",
   ["OAK: %s!\nThis isn't the\ntime to use that!"] = "CARVALHO: %s!\nNão é o momento\011de usar isto!",

@@ -174,7 +174,7 @@ return {
     ["UP_GRADE"] = "Uma misteriosa caixa da\nSILPH.",
     ["BERRY"] = "Item de cura automática.\n(10 PS, SEGURA)",
     ["GOLD_BERRY"] = "Item de cura automática.\n(30 PS, SEGURA)",
-    ["SQUIRTBOTTLE"] = "Um pote usado para molhar\nplantas.",
+    ["SQUIRTBOTTLE"] = "Um regador usado para molhar\nplantas.",
     ["ITEM_B0"] = "?",
     ["PARK_BALL"] = "A BOLA do Concurso\nCaça-Insetos.",
     ["RAINBOW_WING"] = "Uma mística pena arco-íris.",

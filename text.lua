@@ -1,5 +1,8 @@
 return function(mod)
+  -- Register the mod's custom font for use in text rendering.
   mod.content.font:register("ttf", { file = mod.assets:path("fonts/fusion-pixel-10px-proportional-latin.ttf"), size = 10 })
+
+  -- Auxiliary function to load a catalog of named strings from a Lua file in the mod's lang/ directory.
   local function catalog(name)
     local body = mod:read("lang/" .. name .. ".lua")
     if not body then return {} end
@@ -13,6 +16,42 @@ return function(mod)
       if type(value) == "string" and value ~= "" then apply(id, value) end
     end
   end
+
+  -- Auxiliary function to register a token that resolves to one of two strings depending on the player's gender.
+  local function genderToken(male, female)
+    return function(game)
+      local save = game and game.save
+      local player = save and save.player
+      local gender = player and player.gender
+      local isFemale = gender == 1 or gender == "female"
+          or gender == "F" or gender == "girl"
+      return isFemale and female or male
+    end
+  end
+
+  -- Registers gender-sensitive tokens for use in dialogue and other text.
+  mod.content.tokens:register("o_a", genderToken("o", "a"))
+  mod.content.tokens:register("O_A", genderToken("O", "A"))
+  mod.content.tokens:register("e_a", genderToken("e", "a"))
+  mod.content.tokens:register("E_A", genderToken("E", "A"))
+  mod.content.tokens:register("a", genderToken("", "a"))
+  mod.content.tokens:register("A", genderToken("", "A"))
+  mod.content.tokens:register("ão", genderToken("ão", "ã"))
+  mod.content.tokens:register("ÃO", genderToken("ÃO", "Ã"))
+  mod.content.tokens:register("o", genderToken("o", ""))
+  mod.content.tokens:register("O", genderToken("O", ""))
+  mod.content.tokens:register("eu_ua", genderToken("eu", "ua"))
+  mod.content.tokens:register("EU_UA", genderToken("EU", "UA"))
+  mod.content.tokens:register("eu_inha", genderToken("eu", "inha"))
+  mod.content.tokens:register("EU_INHA", genderToken("EU", "INHA"))
+  mod.content.tokens:register("bom_boa", genderToken("bom", "boa"))
+  mod.content.tokens:register("BOM_BOA", genderToken("BOM", "BOA"))
+  mod.content.tokens:register("bon_boa", genderToken("bon", "boa"))
+  mod.content.tokens:register("BON_BOA", genderToken("BON", "BOA"))
+  mod.content.tokens:register("mestre_mestra", genderToken("mestre", "mestra"))
+  mod.content.tokens:register("este_esta", genderToken("este", "esta"))
+  mod.content.tokens:register("heroi_heroina", genderToken("herói", "heroína"))
+
   each("dialogue", function(id, value) mod.content.text:override(id, value) end)
   each("phone_contacts", function(id, value) mod.content.phone_contacts:patch(id, { name = value }) end)
   each("decorations", function(id, value) mod.content.decorations:patch(id, { name = value }) end)
