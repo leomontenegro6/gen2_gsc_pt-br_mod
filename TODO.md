@@ -1,6 +1,7 @@
 - Cogitar trocar:
   - "NÚMERO SORTUDO" pra "NÚMERO DA SORTE"
   - "CANAL SORTUDO" pra "CANAL DA SORTE"
+  - Revisar nomes das insígnias
 - Usar o "game-dialog-previewer" pra ajustar todos os diálogos do jogo, pra fazer uso da fonte VWF nova.
   - **dialogue_crystal.lua**: parei na linha 1904
   - **strings.lua**: parei na linha 200
