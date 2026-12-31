@@ -532,7 +532,7 @@ return {
   ["Waiting...!"] = "Esperando…!",
   ["Want to get your\n#DEX rated?"] = "Deseja que sua\nPOKéDEX seja avaliada?",
   ["We hope to see\nyou again!"] = "Esperamos te ver novamente!",
-  ["Welcome to the\nGAME CORNER."] = "Bem-vindo à\nCASA DE JOGOS.",
+  ["Welcome to the\nGAME CORNER."] = "Bem-vindo ao CASSINO.",
   ["Welcome to the UNION ROOM!\012Trainers from every POKéMON game meet here to battle and trade.\012Would you like to go in?"] = "Boas-vindas à SALA DE UNIÃO!\012Treinadores de todos os jogos POKéMON se encontram aqui para batalhar e trocar.\012Você quer entrar?",
   ["Welcome!\012We exchange your\ncoins for fabulous\011prizes!"] = "Bem-vindo!\012Trocamos suas\nfichas por prêmios\011fabulosos!",
   ["When you change a\n#MON BOX, data\011will be saved. OK?"] = "Quando você muda\num BOX #MON,\011os dados serão\011salvos. Tudo bem?",
